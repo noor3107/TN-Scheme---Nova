@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Two professional entrepreneurs shaking hands in a modern workplace with laptop, business growth chart and funding card">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbfffc"/><stop offset="1" stop-color="#eaf7ee"/></linearGradient>
+  <linearGradient id="desk" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0b3f29"/><stop offset="1" stop-color="#123b2c"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="11" stdDeviation="14" flood-color="#123b2a" flood-opacity=".12"/></filter>
+  <style>
+    .float{animation:float 5s ease-in-out infinite}.chart{animation:chartGlow 3s ease-in-out infinite}.handshake{animation:handshakePulse 3.4s ease-in-out infinite;transform-origin:596px 399px}
+    .eye{transform-box:fill-box;transform-origin:center;animation:blink 4.6s infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    @keyframes chartGlow{0%,100%{opacity:.78}50%{opacity:1}}
+    @keyframes handshakePulse{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+    @keyframes blink{0%,92%,96%,100%{transform:scaleY(1)}93.5%,94.5%{transform:scaleY(.12)}}
+  </style>
+</defs>
+<rect width="1200" height="720" rx="46" fill="url(#bg)"/>
+<circle cx="1040" cy="90" r="180" fill="#dff4e6" opacity=".9"/>
+<circle cx="980" cy="650" r="250" fill="#f0faf3"/>
+
+<text x="72" y="78" font-family="Arial,sans-serif" font-size="23" font-weight="800" fill="#123e2a" letter-spacing="3">BUSINESS PARTNERSHIP</text>
+<text x="72" y="112" font-family="Arial,sans-serif" font-size="16" fill="#62766b">Plan • finance • build • grow</text>
+
+<!-- growth chart -->
+<g class="float">
+  <rect x="805" y="112" width="324" height="203" rx="28" fill="#fff" stroke="#d2ead8" stroke-width="2"/>
+  <text x="838" y="154" font-family="Arial,sans-serif" font-size="18" font-weight="800" fill="#163f2d">BUSINESS GROWTH</text>
+  <text x="838" y="181" font-family="Arial,sans-serif" font-size="14" fill="#71847a">Funding • market • performance</text>
+  <path d="M838 266 L885 238 L930 251 L979 205 L1031 224 L1084 165" fill="none" stroke="#0f6b3c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="chart"/>
+  <circle cx="1084" cy="165" r="9" fill="#55c77d"/>
+</g>
+
+<!-- workplace -->
+<ellipse cx="595" cy="624" rx="450" ry="47" fill="#dbeee2"/>
+<rect x="245" y="548" width="710" height="26" rx="13" fill="url(#desk)"/>
+<rect x="292" y="570" width="28" height="92" rx="12" fill="#14372a"/><rect x="880" y="570" width="28" height="92" rx="12" fill="#14372a"/>
+
+<!-- LEFT ENTREPRENEUR -->
+<g>
+  <circle cx="405" cy="280" r="63" fill="#b97045"/>
+  <path d="M344 260C348 214 370 191 405 190c36 0 58 22 64 64-18-14-39-21-64-21-24 0-45 9-61 27Z" fill="#14251e"/>
+  <ellipse class="eye" cx="385" cy="280" rx="4.5" ry="5" fill="#17251f"/><ellipse class="eye" cx="427" cy="280" rx="4.5" ry="5" fill="#17251f"/>
+  <path d="M391 310q14 8 29 0" fill="none" stroke="#7a412e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M321 529V384c0-43 31-74 74-74h22c43 0 74 31 74 74v145Z" fill="#17231f"/>
+  <!-- natural shirt opening and slim tie -->
+  <path d="M382 329h48l-8 77h-32Z" fill="#f9fbfa"/>
+  <path d="M400 338h12l7 12-13 44-13-44Z" fill="#0f6b3c"/>
+  <path d="M323 416C296 441 278 470 266 503" fill="none" stroke="#b97045" stroke-width="23" stroke-linecap="round"/>
+  <rect x="215" y="487" width="91" height="76" rx="13" fill="#0f5c35"/><rect x="242" y="468" width="36" height="25" rx="7" fill="none" stroke="#0f5c35" stroke-width="8"/>
+</g>
+
+<!-- RIGHT ENTREPRENEUR -->
+<g>
+  <circle cx="690" cy="280" r="63" fill="#9f603f"/>
+  <path d="M629 260C634 215 655 192 690 190c37 0 60 22 65 64-18-14-40-21-65-21-24 0-44 9-61 27Z" fill="#14251e"/>
+  <ellipse class="eye" cx="670" cy="280" rx="4.5" ry="5" fill="#17251f"/><ellipse class="eye" cx="712" cy="280" rx="4.5" ry="5" fill="#17251f"/>
+  <path d="M676 310q14 8 29 0" fill="none" stroke="#703c2b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M606 529V384c0-43 31-74 74-74h22c43 0 74 31 74 74v145Z" fill="#0f6b3c"/>
+  <path d="M667 329h48l-8 77h-32Z" fill="#f9fbfa"/>
+  <path d="M685 338h12l7 12-13 44-13-44Z" fill="#17382a"/>
+</g>
+
+<!-- NATURAL HANDSHAKE: centered, unobstructed above laptop -->
+<g class="handshake">
+  <!-- arms -->
+  <path d="M478 409C511 390 536 383 560 388" fill="none" stroke="#b97045" stroke-width="24" stroke-linecap="round"/>
+  <path d="M716 409C682 390 657 383 633 388" fill="none" stroke="#9f603f" stroke-width="24" stroke-linecap="round"/>
+  <!-- jacket cuffs -->
+  <path d="M520 391l25-12" fill="none" stroke="#17231f" stroke-width="14" stroke-linecap="round"/>
+  <path d="M675 391l-25-12" fill="none" stroke="#0f6b3c" stroke-width="14" stroke-linecap="round"/>
+  <!-- clasped hands: two rounded palms with one clean overlap -->
+  <g transform="translate(595 397) rotate(-7)">
+    <rect x="-46" y="-17" width="62" height="34" rx="17" fill="#b97045" stroke="#835039" stroke-width="2.4"/>
+    <ellipse cx="8" cy="2" rx="20" ry="16" fill="#b97045" stroke="#835039" stroke-width="2.4"/>
+  </g>
+  <g transform="translate(597 397) rotate(7)">
+    <rect x="-15" y="-17" width="62" height="34" rx="17" fill="#9f603f" stroke="#754633" stroke-width="2.4"/>
+    <ellipse cx="-8" cy="2" rx="20" ry="16" fill="#9f603f" stroke="#754633" stroke-width="2.4"/>
+  </g>
+  <!-- subtle finger separation -->
+  <path d="M574 397c10 7 18 8 27 2" fill="none" stroke="#774634" stroke-width="2.6" stroke-linecap="round" opacity=".9"/>
+  <path d="M592 399c10 6 18 5 27-2" fill="none" stroke="#6e4231" stroke-width="2.6" stroke-linecap="round" opacity=".9"/>
+</g>
+
+<!-- laptop intentionally below handshake -->
+<g>
+  <rect x="470" y="466" width="255" height="142" rx="18" fill="#17251f"/>
+  <rect x="490" y="485" width="215" height="96" rx="10" fill="#f9fffb"/>
+  <circle cx="598" cy="533" r="14" fill="#31b968"/>
+  <rect x="440" y="603" width="315" height="16" rx="8" fill="#17251f"/>
+</g>
+
+<!-- funding card -->
+<g class="float">
+  <rect x="835" y="363" width="285" height="110" rx="26" fill="#fff" stroke="#d2ead8" stroke-width="2"/>
+  <circle cx="880" cy="418" r="24" fill="#e6f6eb"/>
+  <text x="880" y="427" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="800" fill="#0f6b3c">₹</text>
+  <text x="922" y="406" font-family="Arial,sans-serif" font-size="19" font-weight="800" fill="#163f2d">Funding options</text>
+  <text x="922" y="436" font-family="Arial,sans-serif" font-size="14" fill="#71847a">Loans • subsidy • capital support</text>
+</g>
+</svg>

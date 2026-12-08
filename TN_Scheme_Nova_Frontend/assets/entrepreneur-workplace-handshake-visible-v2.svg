@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbfffc"/><stop offset="1" stop-color="#eaf7ee"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#143c2a" flood-opacity=".12"/></filter>
+  <style>
+    .chart{animation:chartGlow 2.8s ease-in-out infinite}.shake{animation:shake 2.8s ease-in-out infinite;transform-origin:596px 390px}.float{animation:float 4s ease-in-out infinite}.blink{animation:blink 4s infinite}
+    @keyframes chartGlow{0%,100%{opacity:.78}50%{opacity:1}}@keyframes shake{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes blink{0%,94%,100%{opacity:1}95%,97%{opacity:.2}}
+  </style>
+</defs>
+<rect width="1200" height="720" rx="46" fill="url(#bg)"/>
+<circle cx="1015" cy="120" r="175" fill="#dff4e6"/>
+<text x="72" y="76" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#123e2a" letter-spacing="3">BUSINESS PARTNERSHIP</text>
+<text x="72" y="110" font-family="Arial,sans-serif" font-size="16" fill="#62766b">Plan • finance • build • grow</text>
+
+<!-- growth chart -->
+<g class="float" filter="url(#shadow)">
+  <rect x="790" y="118" width="326" height="202" rx="28" fill="#fff" stroke="#d2ead8" stroke-width="2"/>
+  <text x="823" y="158" font-family="Arial,sans-serif" font-size="18" font-weight="800" fill="#163f2d">BUSINESS GROWTH</text>
+  <text x="823" y="186" font-family="Arial,sans-serif" font-size="14" fill="#71847a">Funding • market • performance</text>
+  <path d="M824 270 L875 239 L928 254 L982 204 L1036 226 L1081 170" fill="none" stroke="#0f6b3c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="chart"/>
+  <circle cx="1081" cy="170" r="9" fill="#55c77d"/>
+</g>
+
+<!-- workspace -->
+<ellipse cx="592" cy="616" rx="440" ry="44" fill="#dceee2"/>
+<rect x="270" y="545" width="642" height="26" rx="13" fill="#15372a"/>
+<rect x="312" y="568" width="26" height="88" rx="12" fill="#15372a"/><rect x="844" y="568" width="26" height="88" rx="12" fill="#15372a"/>
+
+<!-- left businessman -->
+<g>
+  <circle cx="405" cy="276" r="62" fill="#b96f43"/>
+  <path d="M347 257q7-61 59-61 49 0 61 54-20-14-59-14-38 0-61 21Z" fill="#15251f"/>
+  <circle cx="385" cy="278" r="4" fill="#15251f" class="blink"/><circle cx="426" cy="278" r="4" fill="#15251f" class="blink"/>
+  <path d="M391 307q15 9 30 0" fill="none" stroke="#793f29" stroke-width="4" stroke-linecap="round"/>
+  <path d="M320 524V375q0-51 53-69h67q54 18 54 69v149Z" fill="#17231f"/>
+  <path d="M389 319h34l-3 100h-28Z" fill="#f7faf8"/>
+  <path d="M402 337h10l6 12-11 43-11-43Z" fill="#0f6b3c"/>
+  <path d="M321 402q-37 31-53 93" fill="none" stroke="#b96f43" stroke-width="23" stroke-linecap="round"/>
+  <rect x="220" y="478" width="88" height="76" rx="12" fill="#0f5c35"/><rect x="246" y="460" width="35" height="24" rx="8" fill="none" stroke="#0f5c35" stroke-width="8"/>
+</g>
+
+<!-- right businessman -->
+<g>
+  <circle cx="691" cy="276" r="62" fill="#9e5f3e"/>
+  <path d="M633 257q8-61 58-61 50 0 63 54-20-14-60-14-37 0-61 21Z" fill="#17251f"/>
+  <circle cx="671" cy="278" r="4" fill="#15251f" class="blink"/><circle cx="712" cy="278" r="4" fill="#15251f" class="blink"/>
+  <path d="M677 307q15 9 30 0" fill="none" stroke="#6f3a28" stroke-width="4" stroke-linecap="round"/>
+  <path d="M606 524V375q0-51 53-69h68q54 18 54 69v149Z" fill="#0f6b3c"/>
+  <path d="M675 319h34l-3 100h-28Z" fill="#f7faf8"/>
+  <path d="M688 337h10l6 12-11 43-11-43Z" fill="#17382a"/>
+</g>
+
+<!-- clearly visible handshake: centered above the laptop -->
+<g class="shake">
+  <!-- natural forearms -->
+  <path d="M474 402 C515 374 548 368 575 382" fill="none" stroke="#b96f43" stroke-width="22" stroke-linecap="round"/>
+  <path d="M718 402 C678 374 645 368 617 382" fill="none" stroke="#9e5f3e" stroke-width="22" stroke-linecap="round"/>
+  <!-- sleeves/cuffs -->
+  <path d="M527 378 L551 366" stroke="#17231f" stroke-width="13" stroke-linecap="round"/>
+  <path d="M665 378 L641 366" stroke="#0f6b3c" stroke-width="13" stroke-linecap="round"/>
+  <!-- handshake hands, deliberately above laptop -->
+  <path d="M557 380 C570 369 583 369 595 380 L608 391 C614 397 614 406 608 412 C602 418 592 419 585 413 L564 396 C556 390 552 385 557 380Z" fill="#b96f43" stroke="#7d4b34" stroke-width="2.5"/>
+  <path d="M635 380 C622 369 609 369 597 380 L584 391 C578 397 578 406 584 412 C590 418 600 419 607 413 L628 396 C636 390 640 385 635 380Z" fill="#9e5f3e" stroke="#73442f" stroke-width="2.5"/>
+  <path d="M583 389 C592 395 600 396 609 389" fill="none" stroke="#70422f" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+</g>
+
+<!-- laptop lowered and narrowed so the handshake stays fully visible -->
+<g filter="url(#shadow)">
+  <rect x="482" y="462" width="238" height="137" rx="18" fill="#17251f"/>
+  <rect x="501" y="480" width="200" height="93" rx="10" fill="#f9fffb"/>
+  <circle cx="601" cy="526" r="14" fill="#30b967"/>
+  <rect x="454" y="594" width="294" height="16" rx="8" fill="#17251f"/>
+</g>
+
+<!-- funding card -->
+<g class="float" filter="url(#shadow)">
+  <rect x="825" y="367" width="290" height="108" rx="26" fill="#fff" stroke="#d2ead8" stroke-width="2"/>
+  <circle cx="869" cy="421" r="24" fill="#e6f6eb"/>
+  <text x="869" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="800" fill="#0f6b3c">₹</text>
+  <text x="912" y="408" font-family="Arial,sans-serif" font-size="19" font-weight="800" fill="#163f2d">Funding options</text>
+  <text x="912" y="437" font-family="Arial,sans-serif" font-size="14" fill="#71847a">Loans • subsidy • capital support</text>
+</g>
+</svg>

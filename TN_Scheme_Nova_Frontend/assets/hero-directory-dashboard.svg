@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-label="Professional Tamil Nadu citizen schemes dashboard showing education, agriculture, health, housing and social support">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fcf9"/><stop offset="1" stop-color="#e6f5ec"/></linearGradient>
+ <linearGradient id="device" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#063c28"/><stop offset="1" stop-color="#0b7b49"/></linearGradient>
+ <filter id="sh"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#07482d" flood-opacity=".14"/></filter>
+</defs>
+<rect x="8" y="8" width="984" height="504" rx="40" fill="url(#bg)"/>
+<circle cx="90" cy="60" r="110" fill="#9ee6b8" opacity=".15"/><circle cx="890" cy="470" r="130" fill="#fff" opacity=".48"/>
+<!-- digital dashboard device -->
+<g transform="translate(305 58)" filter="url(#sh)">
+ <rect width="390" height="392" rx="34" fill="url(#device)"/>
+ <rect x="26" y="25" width="338" height="54" rx="18" fill="#ffffff" opacity=".11"/>
+ <circle cx="52" cy="52" r="8" fill="#78e6a0"/><text x="73" y="57" font-family="Inter,Arial" font-size="12" font-weight="800" fill="#fff">TN SCHEME DIRECTORY</text>
+ <rect x="28" y="102" width="334" height="70" rx="20" fill="#fff" opacity=".96"/>
+ <circle cx="62" cy="137" r="20" fill="#e4f6ea"/><path d="M54 137h16M62 129v16" stroke="#0b7b49" stroke-width="3.5" stroke-linecap="round"/><text x="96" y="133" font-family="Inter,Arial" font-size="12" font-weight="800" fill="#173d2b">Search 100+ opportunities</text><text x="96" y="151" font-family="Inter,Arial" font-size="9.5" fill="#74877d">Filter by category, profile and eligibility</text>
+ <!-- rows -->
+ <g font-family="Inter,Arial">
+  <g transform="translate(28 192)"><rect width="334" height="52" rx="16" fill="#ffffff" opacity=".12"/><rect x="14" y="12" width="28" height="28" rx="9" fill="#dff7e7"/><path d="M21 23c6-4 11-4 17 0v12c-6-4-11-4-17 0zM30 20v15" fill="none" stroke="#0b7b49" stroke-width="2"/><text x="55" y="24" font-size="10.5" font-weight="800" fill="#fff">Education &amp; Scholarships</text><text x="55" y="39" font-size="8.5" fill="#ccefd9">Study support • skills • student welfare</text><circle cx="310" cy="26" r="5" fill="#7ce3a1"/></g>
+  <g transform="translate(28 254)"><rect width="334" height="52" rx="16" fill="#ffffff" opacity=".12"/><rect x="14" y="12" width="28" height="28" rx="9" fill="#dff7e7"/><path d="M29 38V29M29 29c-7 0-10-5-10-10 6 0 10 3 10 10zm0 0c7 0 10-5 10-10-6 0-10 3-10 10z" fill="none" stroke="#0b7b49" stroke-width="2"/><text x="55" y="24" font-size="10.5" font-weight="800" fill="#fff">Agriculture &amp; Livelihood</text><text x="55" y="39" font-size="8.5" fill="#ccefd9">Farm • rural development • livelihood</text><circle cx="310" cy="26" r="5" fill="#7ce3a1"/></g>
+  <g transform="translate(28 316)"><rect width="334" height="52" rx="16" fill="#ffffff" opacity=".12"/><rect x="14" y="12" width="28" height="28" rx="9" fill="#dff7e7"/><path d="M28 18v16M20 26h16" stroke="#0b7b49" stroke-width="2.6" stroke-linecap="round"/><text x="55" y="24" font-size="10.5" font-weight="800" fill="#fff">Health, Housing &amp; Welfare</text><text x="55" y="39" font-size="8.5" fill="#ccefd9">Care • housing • pension • family support</text><circle cx="310" cy="26" r="5" fill="#7ce3a1"/></g>
+ </g>
+</g>
+<!-- side benefit cards -->
+<g font-family="Inter,Arial">
+ <g transform="translate(62 92)" filter="url(#sh)"><rect width="206" height="112" rx="25" fill="#fff"/><circle cx="42" cy="38" r="20" fill="#e5f7ec"/><path d="M30 38l8 8 16-18" fill="none" stroke="#0b7b49" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><text x="76" y="34" font-size="11.5" font-weight="800" fill="#173d2b">Profile match</text><text x="76" y="53" font-size="9" fill="#77897f">See relevant schemes first</text><text x="20" y="85" font-size="9.5" font-weight="700" fill="#0b7345">Strong + possible matches</text></g>
+ <g transform="translate(730 92)" filter="url(#sh)"><rect width="206" height="112" rx="25" fill="#fff"/><circle cx="42" cy="38" r="20" fill="#e5f7ec"/><path d="M31 28h22v23H31zM37 23h10v5" fill="none" stroke="#0b7b49" stroke-width="3"/><text x="76" y="34" font-size="11.5" font-weight="800" fill="#173d2b">Documents</text><text x="76" y="53" font-size="9" fill="#77897f">Know what to keep ready</text><text x="20" y="85" font-size="9.5" font-weight="700" fill="#0b7345">Scheme-specific guidance</text></g>
+ <g transform="translate(62 286)" filter="url(#sh)"><rect width="206" height="112" rx="25" fill="#fff"/><circle cx="42" cy="38" r="20" fill="#e5f7ec"/><path d="M30 37h24M42 25v24" stroke="#0b7b49" stroke-width="3" stroke-linecap="round"/><text x="76" y="34" font-size="11.5" font-weight="800" fill="#173d2b">Citizen support</text><text x="76" y="53" font-size="9" fill="#77897f">Across life stages</text><text x="20" y="85" font-size="9.5" font-weight="700" fill="#0b7345">Education to welfare</text></g>
+ <g transform="translate(730 286)" filter="url(#sh)"><rect width="206" height="112" rx="25" fill="#fff"/><circle cx="42" cy="38" r="20" fill="#e5f7ec"/><path d="M31 44l11-18 11 18z" fill="none" stroke="#0b7b49" stroke-width="3"/><text x="76" y="34" font-size="11.5" font-weight="800" fill="#173d2b">Official links</text><text x="76" y="53" font-size="9" fill="#77897f">Verify before applying</text><text x="20" y="85" font-size="9.5" font-weight="700" fill="#0b7345">Source-led information</text></g>
+</g>
+<!-- connectors -->
+<g stroke="#7bc99a" stroke-width="3" stroke-dasharray="6 9" opacity=".6"><path d="M268 148h37M695 148h35M268 342h37M695 342h35"/></g>
+</svg>
